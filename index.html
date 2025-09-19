@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Guardiões da Telha</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardiões da Lagoa da Telha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌊 Guardiões da Lagoa da Telha 🌊</h1>
+  <p class="instructions">Jogue sozinho! Role o dado e responda perguntas sobre a Lagoa da Telha para avançar até o fim do tabuleiro.</p>
+
+  <div id="board" aria-label="Tabuleiro de jogo"></div>
+
+  <div class="controls">
+    <button id="rollDice" type="button">🎲 Rolar Dado</button>
+    <p id="diceResult" aria-live="polite"></p>
+
+    <div id="questionBox" class="hidden" role="region" aria-labelledby="questionText">
+      <p id="questionText"></p>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" aria-live="polite"></p>
+    </div>
+
+    <div id="errorBox" class="hidden error" role="alert"></div>
+  </div>
+
+  <footer>Desenvolvido por <strong>PEDRO NOLAN </strong> ©</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
